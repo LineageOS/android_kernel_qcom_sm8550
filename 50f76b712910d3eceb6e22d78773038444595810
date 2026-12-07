@@ -50,6 +50,24 @@
       "message": "make[1]: Leaving directory \u0027/home/mba/Android/out/target/product/rtwo/obj/KERNEL_OBJ\u0027\nmake: Leaving directory \u0027/home/mba/Android/kernel/motorola/sm8550\u0027\nstderr:\nld.lld: warning: ../../../../../../kernel/motorola/sm8550/drivers/extcon/extcon-ktm5030.c:403:0: stack frame size (4256) exceeds limit (2048) in function \u0027ktm5030_write_image\n\u0027\nERROR: modpost: \"shmem_file\" [drivers/input/misc/qcom-hv-haptics.ko] undefined!\nmake[2]: *** [/home/mba/Android/kernel/motorola/sm8550/scripts/Makefile.modpost:157: modules-only.symvers] Error 1\nmake[2]: *** Deleting file \u0027modules-only.symvers\u0027\nmake[1]: *** [/home/mba/Android/kernel/motorola/sm8550/Makefile:1908: modules] Error 2\nmake: *** [Makefile:239: __sub-make] Error 2\nFAILED: ninja: \n1h59m04.70s Build Failure: 722 done, 1 failed, 29 remaining - 0.10/s\n cannot make progress due to previous 1 errors: exit\u003d2\nwarning: ninja: see ./out/siso_output for full command line and output\n or ./out/siso.INFO\nuse ./out/siso_failed_commands.sh to re-run failed commands\n21:32:59 ninja failed with: exit status 1\n\n#### failed to build some targets (02:43:18 (hh:mm:ss)) ####\n\nrtwo build failed",
       "revId": "50f76b712910d3eceb6e22d78773038444595810",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cbce5522_415fd0cd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-07T18:22:29Z",
+      "side": 1,
+      "message": "Pick https://review.lineageos.org/c/LineageOS/android_kernel_oneplus_sm8550/+/518502 to your kernel. I am not sure if this should be in common kernel.",
+      "parentUuid": "b40b7719_1ccd44ee",
+      "revId": "50f76b712910d3eceb6e22d78773038444595810",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
