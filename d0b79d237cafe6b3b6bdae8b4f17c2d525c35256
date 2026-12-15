@@ -33,6 +33,24 @@
       "message": "this feels like something to keep to OEM kernel?",
       "revId": "d0b79d237cafe6b3b6bdae8b4f17c2d525c35256",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "513a23cd_9ff2c7b8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 35315
+      },
+      "writtenOn": "2026-12-15T23:48:19Z",
+      "side": 1,
+      "message": "usb tethering doesn\u0027t work on meizu sm8550 and xiaomi sm8550. compared with Id53bd44254076a358d66dde036010e5796af16ae, telling the compiler not to mark these functions as noinline would be a much smaller change",
+      "parentUuid": "f163f578_9bbc380b",
+      "revId": "d0b79d237cafe6b3b6bdae8b4f17c2d525c35256",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
