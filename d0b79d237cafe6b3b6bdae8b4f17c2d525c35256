@@ -86,6 +86,24 @@
       "message": "discussed in qcom channel, fine",
       "revId": "d0b79d237cafe6b3b6bdae8b4f17c2d525c35256",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "61f4cc70_78bdbaa8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-16T19:43:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "09154024_294ceb7c",
+      "revId": "d0b79d237cafe6b3b6bdae8b4f17c2d525c35256",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
