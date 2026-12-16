@@ -51,6 +51,24 @@
       "parentUuid": "f163f578_9bbc380b",
       "revId": "d0b79d237cafe6b3b6bdae8b4f17c2d525c35256",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "09154024_294ceb7c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 37408
+      },
+      "writtenOn": "2026-12-16T09:57:58Z",
+      "side": 1,
+      "message": "it currently fixed usb tethering that makes kernel panic in Meizu sm8550 and Xiaomi sm8550",
+      "parentUuid": "513a23cd_9ff2c7b8",
+      "revId": "d0b79d237cafe6b3b6bdae8b4f17c2d525c35256",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
